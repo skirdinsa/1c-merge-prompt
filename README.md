@@ -22,6 +22,7 @@ ___
 ![Infostart](https://github.com/Bayselonarrend/TelegramEnterprise/raw/main/infostart.svg)
 
 Статьи на Инфостарте:<br>
+- [Готовый промпт для обновления процедур и функций 1С в режиме «ИзменениеИКонтроль»](https://infostart.ru/public/articles/2550690/)
 - [Как искусственный интеллект допиливал интеграцию 1С и «Битрикс24»](https://infostart.ru/public/2108696/)
 - [5 задач, которые в компании «Теплолюкс» решили с помощью «1С:Шины»](https://infostart.ru/public/2145859/)
 - [Обзор программного продукта «1С:Интеграция КОРП»](https://infostart.ru/public/2159148/)
